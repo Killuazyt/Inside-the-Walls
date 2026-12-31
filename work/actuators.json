@@ -1,0 +1,71 @@
+{
+ "01_Shiganshina": [
+  [
+   "水闸",
+   "Sluice • movable counterweight",
+   32.056,
+   22.996,
+   22.996
+  ],
+  [
+   "内门",
+   "Hub gate • movable counterweight",
+   33.288,
+   25.406,
+   25.406
+  ],
+  [
+   "外门",
+   "Expedition gate • movable counterweight",
+   33.246,
+   25.364,
+   33.246
+  ]
+ ],
+ "02_Trost": [
+  [
+   "外门",
+   "Trost • outer • road • sliding leaf",
+   -0.042,
+   7.84,
+   -0.042
+  ],
+  [
+   "水闸",
+   "Trost • inland • sluice • movable counterweight",
+   32.056,
+   22.996,
+   22.996
+  ],
+  [
+   "内门",
+   "Trost • inland • road • movable counterweight",
+   33.288,
+   25.406,
+   25.406
+  ]
+ ],
+ "03_Stohess": [
+  [
+   "外门",
+   "Stohess • outer • road • sliding leaf",
+   -0.042,
+   7.84,
+   -0.042
+  ],
+  [
+   "水闸",
+   "Stohess • inland • sluice • movable counterweight",
+   32.056,
+   22.996,
+   22.996
+  ],
+  [
+   "内门",
+   "Stohess • inland • road • movable counterweight",
+   33.288,
+   25.406,
+   25.406
+  ]
+ ]
+}

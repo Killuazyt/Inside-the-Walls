@@ -1,0 +1,4 @@
+# Only necessary for procedural reconstruction and editing scripts.
+# Use the matching Blender Python interpreter.
+shapely==2.2.0
+Pillow==13.0.0
